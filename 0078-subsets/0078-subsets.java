@@ -1,7 +1,7 @@
 class Solution {
     public List<List<Integer>> subsets(int[] nums) {
         int n = nums.length;
-        int totalsub= 1 << n; 
+        int totalsub= 1 << n; //2^n
         List<List<Integer>> result = new ArrayList<>();
 
         for (int num = 0; num < totalsub; num++) {
