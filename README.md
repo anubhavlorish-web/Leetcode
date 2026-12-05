@@ -147,6 +147,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0069-sqrtx](https://github.com/anubhavlorish-web/Leetcode/tree/master/0069-sqrtx) |
 | [0189-rotate-array](https://github.com/anubhavlorish-web/Leetcode/tree/master/0189-rotate-array) |
 | [0268-missing-number](https://github.com/anubhavlorish-web/Leetcode/tree/master/0268-missing-number) |
+| [1922-count-good-numbers](https://github.com/anubhavlorish-web/Leetcode/tree/master/1922-count-good-numbers) |
 ## Hash Table
 |  |
 | ------- |
@@ -261,6 +262,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0050-powx-n](https://github.com/anubhavlorish-web/Leetcode/tree/master/0050-powx-n) |
+| [1922-count-good-numbers](https://github.com/anubhavlorish-web/Leetcode/tree/master/1922-count-good-numbers) |
 ## Backtracking
 |  |
 | ------- |
