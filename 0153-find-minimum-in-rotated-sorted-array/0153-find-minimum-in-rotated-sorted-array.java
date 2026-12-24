@@ -1,16 +1,17 @@
 class Solution {
-    public int findMin(int[] nums) {
-        int i=0;
-        int j= nums.length-1;
+    public int findMin(int[] nums){
+        int n =nums.length;
+        int low=0;
+        int high=n-1;
 
-        while(i<j){
-            int mid=i+(j-i)/2;
-            if(nums[mid]>nums[j]){
-                 i =mid+1;
+        while(low<high){
+            int mid=low+(high-low)/2;
+            if(nums[mid]>nums[high]){
+                low=mid+1;
             }else{
-                j=mid;
+                high=mid;
             }
         }
-        return nums[i];
+        return nums[low];
     }
 }
