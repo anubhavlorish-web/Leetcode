@@ -154,6 +154,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0069-sqrtx](https://github.com/anubhavlorish-web/Leetcode/tree/master/0069-sqrtx) |
 | [0189-rotate-array](https://github.com/anubhavlorish-web/Leetcode/tree/master/0189-rotate-array) |
 | [0268-missing-number](https://github.com/anubhavlorish-web/Leetcode/tree/master/0268-missing-number) |
+| [0672-bulb-switcher-ii](https://github.com/anubhavlorish-web/Leetcode/tree/master/0672-bulb-switcher-ii) |
 | [1922-count-good-numbers](https://github.com/anubhavlorish-web/Leetcode/tree/master/1922-count-good-numbers) |
 ## Hash Table
 |  |
@@ -174,6 +175,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0078-subsets](https://github.com/anubhavlorish-web/Leetcode/tree/master/0078-subsets) |
 | [0268-missing-number](https://github.com/anubhavlorish-web/Leetcode/tree/master/0268-missing-number) |
+| [0672-bulb-switcher-ii](https://github.com/anubhavlorish-web/Leetcode/tree/master/0672-bulb-switcher-ii) |
 ## Sorting
 |  |
 | ------- |
@@ -275,4 +277,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0078-subsets](https://github.com/anubhavlorish-web/Leetcode/tree/master/0078-subsets) |
+## Depth-First Search
+|  |
+| ------- |
+| [0672-bulb-switcher-ii](https://github.com/anubhavlorish-web/Leetcode/tree/master/0672-bulb-switcher-ii) |
+## Breadth-First Search
+|  |
+| ------- |
+| [0672-bulb-switcher-ii](https://github.com/anubhavlorish-web/Leetcode/tree/master/0672-bulb-switcher-ii) |
 <!---LeetCode Topics End-->
