@@ -58,6 +58,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1901-find-a-peak-element-ii](https://github.com/anubhavlorish-web/Leetcode/tree/master/1901-find-a-peak-element-ii) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/anubhavlorish-web/Leetcode/tree/master/2149-rearrange-array-elements-by-sign) |
 | [3842-toggle-light-bulbs](https://github.com/anubhavlorish-web/Leetcode/tree/master/3842-toggle-light-bulbs) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/anubhavlorish-web/Leetcode/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Binary Search
 |  |
 | ------- |
@@ -255,6 +256,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0560-subarray-sum-equals-k](https://github.com/anubhavlorish-web/Leetcode/tree/master/0560-subarray-sum-equals-k) |
 | [0713-subarray-product-less-than-k](https://github.com/anubhavlorish-web/Leetcode/tree/master/0713-subarray-product-less-than-k) |
 | [1004-max-consecutive-ones-iii](https://github.com/anubhavlorish-web/Leetcode/tree/master/1004-max-consecutive-ones-iii) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/anubhavlorish-web/Leetcode/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Stack
 |  |
 | ------- |
