@@ -57,6 +57,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1752-check-if-array-is-sorted-and-rotated](https://github.com/anubhavlorish-web/Leetcode/tree/master/1752-check-if-array-is-sorted-and-rotated) |
 | [1901-find-a-peak-element-ii](https://github.com/anubhavlorish-web/Leetcode/tree/master/1901-find-a-peak-element-ii) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/anubhavlorish-web/Leetcode/tree/master/2149-rearrange-array-elements-by-sign) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/anubhavlorish-web/Leetcode/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 | [3842-toggle-light-bulbs](https://github.com/anubhavlorish-web/Leetcode/tree/master/3842-toggle-light-bulbs) |
 | [3964-minimum-lights-to-illuminate-a-road](https://github.com/anubhavlorish-web/Leetcode/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Binary Search
@@ -130,6 +131,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0119-pascals-triangle-ii](https://github.com/anubhavlorish-web/Leetcode/tree/master/0119-pascals-triangle-ii) |
 | [0152-maximum-product-subarray](https://github.com/anubhavlorish-web/Leetcode/tree/master/0152-maximum-product-subarray) |
 | [0410-split-array-largest-sum](https://github.com/anubhavlorish-web/Leetcode/tree/master/0410-split-array-largest-sum) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/anubhavlorish-web/Leetcode/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 ## Manacher
 |  |
 | ------- |
@@ -185,6 +187,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0078-subsets](https://github.com/anubhavlorish-web/Leetcode/tree/master/0078-subsets) |
 | [0268-missing-number](https://github.com/anubhavlorish-web/Leetcode/tree/master/0268-missing-number) |
 | [0672-bulb-switcher-ii](https://github.com/anubhavlorish-web/Leetcode/tree/master/0672-bulb-switcher-ii) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/anubhavlorish-web/Leetcode/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 ## Sorting
 |  |
 | ------- |
@@ -297,4 +300,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0672-bulb-switcher-ii](https://github.com/anubhavlorish-web/Leetcode/tree/master/0672-bulb-switcher-ii) |
+## Graph Theory
+|  |
+| ------- |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/anubhavlorish-web/Leetcode/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
+## Topological Sort
+|  |
+| ------- |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/anubhavlorish-web/Leetcode/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
+## Bitmask
+|  |
+| ------- |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/anubhavlorish-web/Leetcode/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 <!---LeetCode Topics End-->
